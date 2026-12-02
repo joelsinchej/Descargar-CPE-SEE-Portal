@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Política de privacidad de la extensión Descarga CPE SEE Portal.">
+  <title>Política de privacidad — Descarga CPE SEE Portal</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar"><a class="brand" href="./">Descarga CPE <span>SEE Portal</span></a><nav><a href="tutorial.html">Tutorial</a><a href="privacidad.html" aria-current="page">Privacidad</a></nav></header>
+  <main class="document">
+    <p class="eyebrow">INFORMACIÓN Y DATOS</p>
+    <h1>Política de privacidad</h1>
+    <p class="lead">Esta política describe el tratamiento de datos de la extensión Descarga CPE SEE Portal, versión 1.8.2.</p>
+    <div class="metadata"><strong>Responsable:</strong> Joel Sinche<br><strong>Contacto:</strong> joelsinche@outlook.com<br><strong>Vigente desde:</strong> 2 de diciembre de 2026</div>
+
+    <h2>Qué hace la extensión</h2>
+    <p>La extensión ayuda al usuario a iniciar sesión en SUNAT y a guardar en su dispositivo los archivos XML y PDF de los comprobantes electrónicos disponibles en la consulta CPE que el usuario realiza.</p>
+
+    <h2>Datos que procesa</h2>
+    <p>Para realizar esas funciones, la extensión procesa:</p>
+    <ul>
+      <li><strong>Datos de identificación:</strong> RUC, alias de empresa y nombre de usuario SOL introducidos por el usuario.</li>
+      <li><strong>Datos de autenticación:</strong> clave SOL, clave maestra y cookies de sesión de SUNAT.</li>
+      <li><strong>Datos financieros y contenido de SUNAT:</strong> identificadores y valores de los comprobantes que aparecen en los resultados CPE consultados, y los XML/PDF solicitados.</li>
+      <li><strong>Actividad reciente:</strong> fecha y hora del último ingreso por empresa, almacenadas localmente para ordenar la lista por uso reciente.</li>
+    </ul>
+
+    <h2>Uso, almacenamiento y transferencias</h2>
+    <p>Los datos se usan para proteger localmente la lista de empresas, facilitar el ingreso a SUNAT, leer los resultados CPE que el usuario consulta y guardar los archivos seleccionados. Las credenciales se envían a SUNAT cuando el usuario inicia sesión; las solicitudes de comprobantes también se realizan en el servicio de SUNAT.</p>
+    <p>La lista de credenciales se cifra en el dispositivo con una clave maestra. Mientras la bóveda está desbloqueada, la clave derivada se mantiene temporalmente en la sesión de la extensión. Las copias de seguridad que crea la extensión contienen datos cifrados y requieren su contraseña. Los XML y PDF descargados quedan en la carpeta Descargas que administra Chrome.</p>
+    <p>La extensión no incluye telemetría ni envía estos datos a servidores del desarrollador, servicios de publicidad o analítica. La fecha de último uso se utiliza solo para ordenar la lista y no se transmite al desarrollador.</p>
+
+    <h2>Cookies de SUNAT</h2>
+    <p>Al cambiar de empresa o cerrar sesión, la extensión consulta y elimina las cookies de sunat.gob.pe y sus subdominios para evitar mezclar sesiones. Esto puede cerrar otras sesiones de SUNAT abiertas en el mismo perfil de Chrome.</p>
+
+    <h2>Conservación y eliminación</h2>
+    <p>La bóveda cifrada y el estado local de la extensión permanecen en el perfil de Chrome hasta que el usuario los elimine. El usuario puede quitar empresas desde la extensión o borrar los datos de la extensión en Chrome. Las copias de seguridad y los XML/PDF de Descargas se deben eliminar por separado. Desinstalar la extensión no necesariamente elimina los archivos descargados ni las copias exportadas.</p>
+
+    <h2>Uso limitado</h2>
+    <p>La información se utiliza únicamente para proporcionar, mantener y proteger la finalidad descrita. No se vende ni se comparte con terceros para fines ajenos a esa finalidad. La transferencia a SUNAT ocurre cuando es necesaria para iniciar sesión y obtener los comprobantes solicitados por el usuario. El tratamiento se rige por la Política de Datos de Usuario de Chrome Web Store, incluidos los requisitos de Uso Limitado.</p>
+
+    <h2>Contacto y cambios</h2>
+    <p>Para consultas sobre privacidad, eliminación o cambios en esta política, comunícate con el responsable mediante el correo indicado arriba. Esta política se actualizará si cambian las prácticas de datos de la extensión.</p>
+    <p class="callout"><strong>Antes de publicar:</strong> reemplaza los campos entre corchetes con la identidad y el correo reales del responsable. Confirma que la política coincide con la versión que enviarás a Chrome Web Store.</p>
+  </main>
+  <footer><a href="tutorial.html">Tutorial de uso</a><span>© 2026 Descarga CPE SEE Portal</span></footer>
+</body>
+</html>
